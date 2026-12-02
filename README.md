@@ -1,9 +1,9 @@
 # Validation practice: weather (worked example)
 
-Needs Python 3.12 or newer. Everything runs on your laptop.
+Needs Python 3.12 (the course pins 3.12; see `.python-version`). Everything runs on your laptop.
 
 ```bash
-python3 -m venv .venv
+python3.12 -m venv .venv          # Windows: py -3.12 -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
